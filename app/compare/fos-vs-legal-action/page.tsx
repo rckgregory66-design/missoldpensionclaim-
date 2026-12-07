@@ -12,7 +12,7 @@ import AuthorBox from '@/components/AuthorBox'
 import TLDRBox from '@/components/TLDRBox'
 
 export const metadata: Metadata = {
-  title: 'FOS vs Legal Action for Pension Claims | Which Route Is Better?',
+  title: 'FOS vs Legal Action for Pension Claims: Which Is Better?',
   description: 'FOS pension complaints compared with legal proceedings. FOS is free and simpler; legal action has no cap and may suit some cases. Solicitor guide.',
   alternates: { canonical: '/compare/fos-vs-legal-action/' },
   openGraph: pageOpenGraph('/compare/fos-vs-legal-action/'),
@@ -70,7 +70,7 @@ export default function FOSvsLegalPage() {
 
             <div className="not-prose bg-[#0f2035] border-l-4 border-[#c9a84c] p-5 rounded-r-lg mb-6">
               <p className="text-xs font-semibold text-[#c9a84c] uppercase tracking-wide mb-2">Quick Answer</p>
-              <p className="text-white text-sm leading-relaxed">Use the FOS first in most cases — it is free and effective. Consider legal action if your claim exceeds the £430,000 FOS cap, if the FOS has rejected your complaint, or if speed and certainty justify litigation costs. A solicitor can advise which is right for you.</p>
+              <p data-answer-block className="text-white text-sm leading-relaxed">Use the FOS first in most cases — it is free and effective. Consider legal action if your claim exceeds the £430,000 FOS cap, if the FOS has rejected your complaint, or if speed and certainty justify litigation costs. A solicitor can advise which is right for you.</p>
             </div>
 
             <h2>Side-by-Side Comparison</h2>

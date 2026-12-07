@@ -63,7 +63,7 @@ export default function DbVsDcPage() {
 
           <div className="not-prose bg-[#0f2035] border-l-4 border-[#c9a84c] p-5 rounded-r-lg mb-8">
             <p className="text-xs font-semibold text-[#c9a84c] uppercase tracking-wide mb-2">Quick Answer</p>
-            <p className="text-white text-sm leading-relaxed">A <strong className="text-[#c9a84c]">defined benefit (DB) pension</strong> pays a guaranteed income for life based on salary and service. A <strong className="text-[#c9a84c]">defined contribution (DC) pension</strong> builds a pot whose value depends on investment performance, so retirement income is not guaranteed. Transferring from DB to DC means giving up that guarantee, which is why the FCA says it will not be in most people's best interests.</p>
+            <p data-answer-block className="text-white text-sm leading-relaxed">A <strong className="text-[#c9a84c]">defined benefit (DB) pension</strong> pays a guaranteed income for life based on salary and service. A <strong className="text-[#c9a84c]">defined contribution (DC) pension</strong> builds a pot whose value depends on investment performance, so retirement income is not guaranteed. Transferring from DB to DC means giving up that guarantee, which is why the FCA says it will not be in most people's best interests.</p>
           </div>
 
           <div className="not-prose bg-blue-50 border-l-4 border-blue-400 p-5 rounded-r-lg mb-8">

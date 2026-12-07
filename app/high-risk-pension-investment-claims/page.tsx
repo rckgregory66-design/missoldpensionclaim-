@@ -66,7 +66,7 @@ export default function HighRiskInvestmentPage() {
 
             <div className="not-prose bg-[#0f2035] border-l-4 border-[#c9a84c] p-5 rounded-r-lg mb-6">
               <p className="text-xs font-semibold text-[#c9a84c] uppercase tracking-wide mb-2">Quick Answer</p>
-              <p className="text-white text-sm leading-relaxed">A high-risk pension investment claim arises when an adviser placed your pension savings into speculative or unregulated assets, such as overseas property, storage pods or care home bonds, that were unsuitable for an ordinary pension saver. If the adviser firm has failed, the FSCS may compensate you. If it is still trading, the Financial Ombudsman Service is the usual first step.</p>
+              <p data-answer-block className="text-white text-sm leading-relaxed">A high-risk pension investment claim arises when an adviser placed your pension savings into speculative or unregulated assets, such as overseas property, storage pods or care home bonds, that were unsuitable for an ordinary pension saver. If the adviser firm has failed, the FSCS may compensate you. If it is still trading, the Financial Ombudsman Service is the usual first step.</p>
             </div>
 
             <div className="bg-blue-50 border-l-4 border-blue-400 p-5 rounded-r-lg mb-6">

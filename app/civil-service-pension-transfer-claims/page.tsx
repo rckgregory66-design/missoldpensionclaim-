@@ -64,7 +64,7 @@ export default function CivilServicePensionPage() {
 
             <div className="not-prose bg-[#0f2035] border-l-4 border-[#c9a84c] p-5 rounded-r-lg mb-6">
               <p className="text-xs font-semibold text-[#c9a84c] uppercase tracking-wide mb-2">Quick Answer</p>
-              <p className="text-white text-sm leading-relaxed">For the vast majority of civil servants, advice to transfer out of the CSPS was unsuitable. If you transferred and suffered a loss — or gave up guaranteed benefits — you may have a significant compensation claim. Contact us for a free review.</p>
+              <p data-answer-block className="text-white text-sm leading-relaxed">For the vast majority of civil servants, advice to transfer out of the CSPS was unsuitable. If you transferred and suffered a loss — or gave up guaranteed benefits — you may have a significant compensation claim. Contact us for a free review.</p>
             </div>
 
             <div className="not-prose bg-red-50 border-l-4 border-red-400 p-5 rounded-r-lg mb-8 flex gap-3">

@@ -51,7 +51,7 @@ export default function HowMuchCompensationPage() {
             <p className="text-lg text-gray-600 mb-6 leading-relaxed speakable">How much you can recover in a pension mis-selling claim depends on the size of your actual loss, the route you take, and whether the firm is still solvent. Understanding the caps, calculation methods, and what factors affect the amount is essential before starting a claim — and can significantly influence which route you pursue.</p>
             <div className="not-prose bg-[#0f2035] border-l-4 border-[#c9a84c] p-5 rounded-r-lg mb-6">
               <p className="text-xs font-semibold text-[#c9a84c] uppercase tracking-wide mb-2">Quick Answer</p>
-              <p className="text-white text-sm leading-relaxed">Compensation puts you back where you should have been. The specific amount depends on the type of claim, the loss calculation, and the route. Contact us for a free assessment — we quantify losses as part of our initial review.</p>
+              <p data-answer-block className="text-white text-sm leading-relaxed">Compensation puts you back where you should have been. The specific amount depends on the type of claim, the loss calculation, and the route. Contact us for a free assessment — we quantify losses as part of our initial review.</p>
             </div>
             <h2>Compensation Caps — FOS and FSCS</h2>
             <div className="not-prose overflow-x-auto mb-8">

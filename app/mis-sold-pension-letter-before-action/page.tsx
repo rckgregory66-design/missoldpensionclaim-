@@ -61,7 +61,7 @@ export default function LetterBeforeActionPage() {
             <p className="text-lg text-gray-600 mb-6 leading-relaxed speakable">A letter before action is the formal step before court proceedings in a professional negligence claim — including pension mis-selling claims pursued via litigation. It is governed by the Pre-Action Protocol for Professional Negligence and must meet specific requirements. Understanding when one is needed — and what it must contain — is essential if you are considering legal action.</p>
             <div className="not-prose bg-[#0f2035] border-l-4 border-[#c9a84c] p-5 rounded-r-lg mb-6">
               <p className="text-xs font-semibold text-[#c9a84c] uppercase tracking-wide mb-2">Quick Answer</p>
-              <p className="text-white text-sm leading-relaxed">A letter before action is a step in litigation — it precedes court proceedings and must comply with the Pre-Action Protocol for Professional Negligence. For FOS complaints, see our <Link href="/pension-complaint-letter-template/" className="text-[#c9a84c] underline">complaint letter template guide</Link>. For court proceedings, contact us for specialist legal help.</p>
+              <p data-answer-block className="text-white text-sm leading-relaxed">A letter before action is a step in litigation — it precedes court proceedings and must comply with the Pre-Action Protocol for Professional Negligence. For FOS complaints, see our <Link href="/pension-complaint-letter-template/" className="text-[#c9a84c] underline">complaint letter template guide</Link>. For court proceedings, contact us for specialist legal help.</p>
             </div>
             <h2>What a Letter Before Action Must Include</h2>
             <div className="not-prose space-y-3 mb-8">

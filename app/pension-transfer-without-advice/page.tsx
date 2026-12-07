@@ -51,7 +51,7 @@ export default function PensionTransferWithoutAdvicePage() {
             <p className="text-lg text-gray-600 mb-6 leading-relaxed speakable">The mandatory advice requirement for DB pension transfers was designed specifically to protect pension savers from transferring valuable guaranteed benefits without professional guidance. Where that protection was circumvented — whether by the scheme, the <Link href="/mis-sold-sipp-claims/" className="text-[#1e3a5f] underline">SIPP</Link> operator, or the parties who facilitated the transfer — there may be significant claims available.</p>
             <div className="not-prose bg-[#0f2035] border-l-4 border-[#c9a84c] p-5 rounded-r-lg mb-6">
               <p className="text-xs font-semibold text-[#c9a84c] uppercase tracking-wide mb-2">Quick Answer</p>
-              <p className="text-white text-sm leading-relaxed">For DB transfers above £30,000, regulated advice is legally required. If your transfer proceeded without it — or with advice from an unregulated party — there may be claims against the scheme, the SIPP operator, and any facilitating intermediary. Contact us for a free assessment.</p>
+              <p data-answer-block className="text-white text-sm leading-relaxed">For DB transfers above £30,000, regulated advice is legally required. If your transfer proceeded without it — or with advice from an unregulated party — there may be claims against the scheme, the SIPP operator, and any facilitating intermediary. Contact us for a free assessment.</p>
             </div>
             <div className="not-prose bg-red-50 border-l-4 border-red-400 p-5 rounded-r-lg mb-8 flex gap-3">
               <AlertTriangle size={20} className="text-red-500 shrink-0 mt-0.5" />

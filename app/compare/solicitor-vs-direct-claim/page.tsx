@@ -12,7 +12,7 @@ import AuthorBox from '@/components/AuthorBox'
 import TLDRBox from '@/components/TLDRBox'
 
 export const metadata: Metadata = {
-  title: 'Solicitor vs Direct Claim: Which Is Better for a Pension Claim?',
+  title: 'Solicitor vs Direct Claim: Which Is Better for Pensions?',
   description: 'Should you use a solicitor or go direct to FOS or FSCS for your pension claim? Honest comparison of costs, speed, complexity and outcomes. Solicitor guide.',
   alternates: { canonical: '/compare/solicitor-vs-direct-claim/' },
   openGraph: pageOpenGraph('/compare/solicitor-vs-direct-claim/'),
@@ -70,7 +70,7 @@ export default function SolicitorVsDirectPage() {
 
             <div className="not-prose bg-[#0f2035] border-l-4 border-[#c9a84c] p-5 rounded-r-lg mb-8">
               <p className="text-xs font-semibold text-[#c9a84c] uppercase tracking-wide mb-2">Quick Answer</p>
-              <p className="text-white text-sm leading-relaxed">For straightforward claims, going direct to the FOS or FSCS is free and often effective. For DB transfers, large losses, or multi-party claims, a no win no fee solicitor can increase recovery and handle complexity. You can always start direct and add professional support later.</p>
+              <p data-answer-block className="text-white text-sm leading-relaxed">For straightforward claims, going direct to the FOS or FSCS is free and often effective. For DB transfers, large losses, or multi-party claims, a no win no fee solicitor can increase recovery and handle complexity. You can always start direct and add professional support later.</p>
             </div>
 
             <h2>Head-to-Head Comparison</h2>

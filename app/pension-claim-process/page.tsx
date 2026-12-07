@@ -90,7 +90,7 @@ export default function ClaimProcessPage() {
 
             <div className="not-prose bg-[#0f2035] border-l-4 border-[#c9a84c] p-5 rounded-r-lg mb-6">
               <p className="text-xs font-semibold text-[#c9a84c] uppercase tracking-wide mb-2">Quick Answer</p>
-              <p className="text-white text-sm leading-relaxed">The claim process has three main phases: (1) free initial review of your situation and documents; (2) identifying the right route — <a href="/financial-ombudsman-pension-complaints/" className="text-[#c9a84c] underline">FOS complaint</a>, <a href="/fscs-pension-claims/" className="text-[#c9a84c] underline">FSCS application</a>, or legal proceedings; and (3) submitting and pursuing the claim. Most people do not need to do anything themselves beyond providing documents — we manage the process on your behalf.</p>
+              <p data-answer-block className="text-white text-sm leading-relaxed">The claim process has three main phases: (1) free initial review of your situation and documents; (2) identifying the right route — <a href="/financial-ombudsman-pension-complaints/" className="text-[#c9a84c] underline">FOS complaint</a>, <a href="/fscs-pension-claims/" className="text-[#c9a84c] underline">FSCS application</a>, or legal proceedings; and (3) submitting and pursuing the claim. Most people do not need to do anything themselves beyond providing documents — we manage the process on your behalf.</p>
             </div>
 
             <div className="bg-blue-50 border-l-4 border-blue-400 p-5 rounded-r-lg mb-8">

@@ -12,7 +12,7 @@ import AuthorBox from '@/components/AuthorBox'
 import TLDRBox from '@/components/TLDRBox'
 
 export const metadata: Metadata = {
-  title: 'What Is a Cash Equivalent Transfer Value (CETV)? | Pension Guide',
+  title: 'What Is a Cash Equivalent Transfer Value (CETV)?',
   description: 'A CETV is the lump sum your defined benefit scheme will pay to transfer your pension. It rarely reflects the true value of what you give up. Solicitor guide.',
   alternates: { canonical: '/what-is-a-cash-equivalent-transfer-value/' },
   openGraph: pageOpenGraph('/what-is-a-cash-equivalent-transfer-value/'),
@@ -55,7 +55,7 @@ export default function CETVPage() {
 
             <div className="not-prose bg-[#0f2035] border-l-4 border-[#c9a84c] p-5 rounded-r-lg mb-6">
               <p className="text-xs font-semibold text-[#c9a84c] uppercase tracking-wide mb-2">Quick Answer</p>
-              <p className="text-white text-sm leading-relaxed">A CETV is the transfer value your DB scheme paid when you left it. It is not what your DB pension was "worth" — the true cost of replacing the guaranteed income, inflation-linking and spousal pension is usually much higher. This gap is what drives large compensation figures in DB transfer claims.</p>
+              <p data-answer-block className="text-white text-sm leading-relaxed">A CETV is the transfer value your DB scheme paid when you left it. It is not what your DB pension was "worth" — the true cost of replacing the guaranteed income, inflation-linking and spousal pension is usually much higher. This gap is what drives large compensation figures in DB transfer claims.</p>
             </div>
 
             <h2>How a CETV Is Calculated</h2>

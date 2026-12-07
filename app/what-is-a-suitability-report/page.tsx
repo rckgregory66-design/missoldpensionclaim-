@@ -64,7 +64,7 @@ export default function SuitabilityReportPage() {
 
             <div className="not-prose bg-[#0f2035] border-l-4 border-[#c9a84c] p-5 rounded-r-lg mb-6">
               <p className="text-xs font-semibold text-[#c9a84c] uppercase tracking-wide mb-2">Quick Answer</p>
-              <p className="text-white text-sm leading-relaxed">A suitability report is a written document from your adviser explaining why their recommendation was right for you. FCA rules required them to produce one. If you never received a suitability report, or it was inadequate, that may support your claim — even if you have no other documentation.</p>
+              <p data-answer-block className="text-white text-sm leading-relaxed">A suitability report is a written document from your adviser explaining why their recommendation was right for you. FCA rules required them to produce one. If you never received a suitability report, or it was inadequate, that may support your claim — even if you have no other documentation.</p>
             </div>
 
             <h2>What Is a Suitability Report?</h2>

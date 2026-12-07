@@ -52,7 +52,7 @@ export default function DefinedBenefitPage() {
 
             <div className="not-prose bg-[#0f2035] border-l-4 border-[#c9a84c] p-5 rounded-r-lg mb-8">
               <p className="text-xs font-semibold text-[#c9a84c] uppercase tracking-wide mb-2">Quick Answer</p>
-              <p className="text-white text-sm leading-relaxed">A defined benefit (DB) pension transfer claim arises when an adviser recommended giving up a guaranteed pension income for a cash transfer value and the advice was unsuitable. The FCA's position is that transferring out of a DB scheme is not in most people's best interests. If you were advised to transfer, particularly between 2015 and 2020, your advice may be worth reviewing.</p>
+              <p data-answer-block className="text-white text-sm leading-relaxed">A defined benefit (DB) pension transfer claim arises when an adviser recommended giving up a guaranteed pension income for a cash transfer value and the advice was unsuitable. The FCA's position is that transferring out of a DB scheme is not in most people's best interests. If you were advised to transfer, particularly between 2015 and 2020, your advice may be worth reviewing.</p>
             </div>
 
             <div className="bg-amber-50 border-l-4 border-[#c9a84c] p-5 rounded-r-lg mb-8">

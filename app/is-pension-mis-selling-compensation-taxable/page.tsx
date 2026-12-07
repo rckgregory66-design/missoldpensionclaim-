@@ -55,7 +55,7 @@ export default function TaxablePage() {
 
             <div className="not-prose bg-[#0f2035] border-l-4 border-[#c9a84c] p-5 rounded-r-lg mb-6">
               <p className="text-xs font-semibold text-[#c9a84c] uppercase tracking-wide mb-2">Quick Answer</p>
-              <p className="text-white text-sm leading-relaxed">Pension mis-selling compensation is generally not subject to income tax — it is designed to restore a lost financial position, not to provide a gain. However, any interest added to the award may be taxable, and payments directed into a pension can trigger annual allowance issues. Always take independent tax advice before accepting a payment.</p>
+              <p data-answer-block className="text-white text-sm leading-relaxed">Pension mis-selling compensation is generally not subject to income tax — it is designed to restore a lost financial position, not to provide a gain. However, any interest added to the award may be taxable, and payments directed into a pension can trigger annual allowance issues. Always take independent tax advice before accepting a payment.</p>
             </div>
 
             <div className="not-prose bg-amber-50 border-l-4 border-[#c9a84c] p-5 rounded-r-lg mb-8 flex gap-3">

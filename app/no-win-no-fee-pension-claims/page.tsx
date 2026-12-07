@@ -54,7 +54,7 @@ export default function NoWinNoFeePensionClaimsPage() {
 
             <div className="not-prose bg-[#0f2035] border-l-4 border-[#c9a84c] p-5 rounded-r-lg mb-8">
               <p className="text-xs font-semibold text-[#c9a84c] uppercase tracking-wide mb-2">Quick Answer</p>
-              <p className="text-white text-sm leading-relaxed">A no win no fee pension claim is a claim funded under a written agreement where the solicitor’s payment depends on a defined successful outcome. Edward &amp; Amaury Solicitors states that it can often run financial mis-selling cases this way. It cannot be promised for every enquiry, and all charges and deductions must be explained before a client proceeds.</p>
+              <p data-answer-block className="text-white text-sm leading-relaxed">A no win no fee pension claim is a claim funded under a written agreement where the solicitor’s payment depends on a defined successful outcome. Edward &amp; Amaury Solicitors states that it can often run financial mis-selling cases this way. It cannot be promised for every enquiry, and all charges and deductions must be explained before a client proceeds.</p>
             </div>
 
             <h2>Can Pension Claims Be No Win No Fee?</h2>

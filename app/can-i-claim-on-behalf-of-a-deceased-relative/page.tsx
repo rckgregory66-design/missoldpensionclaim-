@@ -55,7 +55,7 @@ export default function DeceasedRelativePage() {
 
             <div className="not-prose bg-[#0f2035] border-l-4 border-[#c9a84c] p-5 rounded-r-lg mb-6">
               <p className="text-xs font-semibold text-[#c9a84c] uppercase tracking-wide mb-2">Quick Answer</p>
-              <p className="text-white text-sm leading-relaxed">In many cases, yes — a mis-sold pension claim can survive and pass to the deceased's estate. The personal representative (executor or administrator) can bring the claim on the estate's behalf. The same time limits apply. Seek advice promptly to confirm whether a claim is still possible.</p>
+              <p data-answer-block className="text-white text-sm leading-relaxed">In many cases, yes — a mis-sold pension claim can survive and pass to the deceased's estate. The personal representative (executor or administrator) can bring the claim on the estate's behalf. The same time limits apply. Seek advice promptly to confirm whether a claim is still possible.</p>
             </div>
 
             <h2>Does a Pension Mis-Selling Claim Die With the Person?</h2>

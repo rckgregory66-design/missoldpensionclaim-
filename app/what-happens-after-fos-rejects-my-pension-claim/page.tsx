@@ -12,7 +12,7 @@ import AuthorBox from '@/components/AuthorBox'
 import TLDRBox from '@/components/TLDRBox'
 
 export const metadata: Metadata = {
-  title: 'What Happens After FOS Rejects My Pension Claim? | Options Guide',
+  title: 'What Happens After FOS Rejects My Pension Claim?',
   description: 'FOS rejected your pension mis-selling complaint? You still have options — legal action, FSCS, or accepting the decision. Solicitor guide to your next steps.',
   alternates: { canonical: '/what-happens-after-fos-rejects-my-pension-claim/' },
   openGraph: pageOpenGraph('/what-happens-after-fos-rejects-my-pension-claim/'),
@@ -63,7 +63,7 @@ export default function FOSRejectionPage() {
 
             <div className="not-prose bg-[#0f2035] border-l-4 border-[#c9a84c] p-5 rounded-r-lg mb-6">
               <p className="text-xs font-semibold text-[#c9a84c] uppercase tracking-wide mb-2">Quick Answer</p>
-              <p className="text-white text-sm leading-relaxed">A Financial Ombudsman rejection does not stop you bringing a court claim. You can reject the ombudsman's decision and pursue litigation, and a court makes its own independent assessment. Time limits still apply, so take legal advice promptly before your options close. Contact us for a free review of your case.</p>
+              <p data-answer-block className="text-white text-sm leading-relaxed">A Financial Ombudsman rejection does not stop you bringing a court claim. You can reject the ombudsman's decision and pursue litigation, and a court makes its own independent assessment. Time limits still apply, so take legal advice promptly before your options close. Contact us for a free review of your case.</p>
             </div>
 
             <div className="not-prose bg-amber-50 border-l-4 border-[#c9a84c] p-5 rounded-r-lg mb-8 flex gap-3">

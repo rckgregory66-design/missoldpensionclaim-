@@ -12,7 +12,7 @@ import AuthorBox from '@/components/AuthorBox'
 import TLDRBox from '@/components/TLDRBox'
 
 export const metadata: Metadata = {
-  title: 'Pension Drawdown Mis-Selling Claims | Unsuitable Drawdown Advice',
+  title: 'Pension Drawdown Mis-Selling Claims | Unsuitable Advice',
   description: 'Advised into drawdown when an annuity or staying in your DB scheme was more suitable? You may have a claim. Solicitor-led, with a free initial review.',
   alternates: { canonical: '/pension-drawdown-mis-selling-claims/' },
   openGraph: pageOpenGraph('/pension-drawdown-mis-selling-claims/'),
@@ -65,7 +65,7 @@ export default function DrawdownMisSellingPage() {
 
             <div className="not-prose bg-[#0f2035] border-l-4 border-[#c9a84c] p-5 rounded-r-lg mb-6">
               <p className="text-xs font-semibold text-[#c9a84c] uppercase tracking-wide mb-2">Quick Answer</p>
-              <p className="text-white text-sm leading-relaxed">Pension drawdown can be mis-sold where the advice did not properly account for your risk appetite, income needs, or capacity for loss — or where a guaranteed income product would have been more appropriate. Contact us for a free review of your situation.</p>
+              <p data-answer-block className="text-white text-sm leading-relaxed">Pension drawdown can be mis-sold where the advice did not properly account for your risk appetite, income needs, or capacity for loss — or where a guaranteed income product would have been more appropriate. Contact us for a free review of your situation.</p>
             </div>
 
             <h2>Factors That Can Make Drawdown Advice Unsuitable</h2>

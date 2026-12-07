@@ -12,7 +12,7 @@ import AuthorBox from '@/components/AuthorBox'
 import TLDRBox from '@/components/TLDRBox'
 
 export const metadata: Metadata = {
-  title: 'What Is a Personal Pension? | Types, Rules & Mis-Selling Guide',
+  title: 'What Is a Personal Pension? Types, Rules & Mis-Selling',
   description: 'A personal pension is a defined contribution scheme you arrange yourself. How they work, who they suit, and when advice about them can be mis-selling.',
   alternates: { canonical: '/what-is-a-personal-pension/' },
   openGraph: pageOpenGraph('/what-is-a-personal-pension/'),
@@ -51,7 +51,7 @@ export default function WhatIsPersonalPensionPage() {
             <p className="text-lg text-gray-600 mb-6 leading-relaxed speakable">A personal pension is a defined contribution arrangement — your retirement income depends on what is paid in and how the fund grows. Unlike defined benefit schemes, there is no guaranteed income. Understanding how personal pensions work is the foundation for understanding whether you have been properly advised about one.</p>
             <div className="not-prose bg-[#0f2035] border-l-4 border-[#c9a84c] p-5 rounded-r-lg mb-8">
               <p className="text-xs font-semibold text-[#c9a84c] uppercase tracking-wide mb-2">Quick Answer</p>
-              <p className="text-white text-sm leading-relaxed">A personal pension is a DC arrangement you arrange yourself. If you were advised to transfer from a better scheme into a personal pension, or the personal pension was sold with unsuitable charges or investments, you may have a mis-selling claim. Contact us for a free review.</p>
+              <p data-answer-block className="text-white text-sm leading-relaxed">A personal pension is a DC arrangement you arrange yourself. If you were advised to transfer from a better scheme into a personal pension, or the personal pension was sold with unsuitable charges or investments, you may have a mis-selling claim. Contact us for a free review.</p>
             </div>
             <h2>Types of Personal Pension</h2>
             <div className="not-prose space-y-3 mb-8">

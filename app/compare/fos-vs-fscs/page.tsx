@@ -62,7 +62,7 @@ export default function FosVsFscsPage() {
 
           <div className="not-prose bg-[#0f2035] border-l-4 border-[#c9a84c] p-5 rounded-r-lg mb-8">
             <p className="text-xs font-semibold text-[#c9a84c] uppercase tracking-wide mb-2">Quick Answer</p>
-            <p className="text-white text-sm leading-relaxed">Use the <strong className="text-[#c9a84c]">FOS</strong> if the adviser firm that gave you bad pension advice is <strong className="text-[#c9a84c]">still trading</strong> and FCA-authorised. Use the <strong className="text-[#c9a84c]">FSCS</strong> if the firm has <strong className="text-[#c9a84c]">failed</strong> and cannot pay claims against it. You can check a firm's status on the FCA Register at register.fca.org.uk.</p>
+            <p data-answer-block className="text-white text-sm leading-relaxed">Use the <strong className="text-[#c9a84c]">FOS</strong> if the adviser firm that gave you bad pension advice is <strong className="text-[#c9a84c]">still trading</strong> and FCA-authorised. Use the <strong className="text-[#c9a84c]">FSCS</strong> if the firm has <strong className="text-[#c9a84c]">failed</strong> and cannot pay claims against it. You can check a firm's status on the FCA Register at register.fca.org.uk.</p>
           </div>
 
           <h2 className="text-2xl font-bold text-[#0f2035] mb-4">Side-by-Side Comparison</h2>

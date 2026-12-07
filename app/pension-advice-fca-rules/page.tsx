@@ -61,7 +61,7 @@ export default function FCARulesPensionAdvicePage() {
             <p className="text-lg text-gray-600 mb-6 leading-relaxed speakable">UK pension advisers are subject to a detailed regulatory framework under the FCA. Understanding which rules apply — and when they apply — is central to any pension mis-selling claim. The rules set the standard of care against which advice is assessed. Breach of those rules that causes a financial loss gives rise to a compensation claim.</p>
             <div className="not-prose bg-[#0f2035] border-l-4 border-[#c9a84c] p-5 rounded-r-lg mb-6">
               <p className="text-xs font-semibold text-[#c9a84c] uppercase tracking-wide mb-2">Quick Answer</p>
-              <p className="text-white text-sm leading-relaxed">FCA rules set the standard of care for pension advisers. Breach of COBS, COBS 19, or PROD that causes financial loss gives rise to a claim under FSMA s.138D, via FOS, or through the FSCS. Contact us for a free assessment of whether the advice you received met the required standard.</p>
+              <p data-answer-block className="text-white text-sm leading-relaxed">FCA rules set the standard of care for pension advisers. Breach of COBS, COBS 19, or PROD that causes financial loss gives rise to a claim under FSMA s.138D, via FOS, or through the FSCS. Contact us for a free assessment of whether the advice you received met the required standard.</p>
             </div>
             <h2>Key FCA Rules in Pension Advice Claims</h2>
             <div className="not-prose space-y-3 mb-8">
