@@ -66,7 +66,7 @@ export default function PensionComplaintLetterPage() {
 
             <div className="not-prose bg-[#0f2035] border-l-4 border-[#c9a84c] p-5 rounded-r-lg mb-6">
               <p className="text-xs font-semibold text-[#c9a84c] uppercase tracking-wide mb-2">Quick Answer</p>
-              <p className="text-white text-sm leading-relaxed">A pension complaint letter to the firm is required before going to the FOS. It should be specific, factual, and evidence-backed — stating clearly what happened, why the advice was unsuitable, and what loss you have suffered. The firm has eight weeks to respond.</p>
+              <p data-answer-block className="text-white text-sm leading-relaxed">A pension complaint letter to the firm is required before going to the FOS. It should be specific, factual, and evidence-backed — stating clearly what happened, why the advice was unsuitable, and what loss you have suffered. The firm has eight weeks to respond.</p>
             </div>
 
             <div className="not-prose bg-amber-50 border-l-4 border-[#c9a84c] p-5 rounded-r-lg mb-8 flex gap-3">

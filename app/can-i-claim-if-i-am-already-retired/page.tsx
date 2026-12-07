@@ -55,7 +55,7 @@ export default function AlreadyRetiredPage() {
 
             <div className="not-prose bg-[#0f2035] border-l-4 border-[#c9a84c] p-5 rounded-r-lg mb-6">
               <p className="text-xs font-semibold text-[#c9a84c] uppercase tracking-wide mb-2">Quick Answer</p>
-              <p className="text-white text-sm leading-relaxed">Yes — you can make a mis-sold pension claim even if you are already retired. What matters is whether the advice you received was unsuitable and whether it caused you a loss. Retirement does not bar a claim and does not mean you accepted the advice. Time limits may apply — seek advice promptly.</p>
+              <p data-answer-block className="text-white text-sm leading-relaxed">Yes — you can make a mis-sold pension claim even if you are already retired. What matters is whether the advice you received was unsuitable and whether it caused you a loss. Retirement does not bar a claim and does not mean you accepted the advice. Time limits may apply — seek advice promptly.</p>
             </div>
 
             <h2>Why Retired Claimants Often Have Strong Cases</h2>

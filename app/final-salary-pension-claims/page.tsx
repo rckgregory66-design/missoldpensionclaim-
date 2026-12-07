@@ -12,7 +12,7 @@ import AuthorBox from '@/components/AuthorBox'
 import TLDRBox from '@/components/TLDRBox'
 
 export const metadata: Metadata = {
-  title: 'Final Salary Pension Transfer Claims | Mis-Selling Solicitors',
+  title: 'Final Salary Pension Transfer Claims | Solicitors',
   description: 'Were you advised to give up your final salary pension? Solicitor-led support for final salary pension transfer mis-selling claims. Free initial enquiry.',
   alternates: { canonical: '/final-salary-pension-claims/' },
   openGraph: pageOpenGraph('/final-salary-pension-claims/'),
@@ -51,7 +51,7 @@ export default function FinalSalaryPage() {
 
             <div className="not-prose bg-[#0f2035] border-l-4 border-[#c9a84c] p-5 rounded-r-lg mb-8">
               <p className="text-xs font-semibold text-[#c9a84c] uppercase tracking-wide mb-2">Quick Answer</p>
-              <p className="text-white text-sm leading-relaxed">A final salary pension transfer claim is a complaint or legal action against an adviser who recommended giving up your guaranteed lifetime income. Final salary and defined benefit pensions are the same thing. The FCA's position is that transferring out is not in most people's best interests. If you were advised to transfer, especially between 2015 and 2020, a free review is worthwhile.</p>
+              <p data-answer-block className="text-white text-sm leading-relaxed">A final salary pension transfer claim is a complaint or legal action against an adviser who recommended giving up your guaranteed lifetime income. Final salary and defined benefit pensions are the same thing. The FCA's position is that transferring out is not in most people's best interests. If you were advised to transfer, especially between 2015 and 2020, a free review is worthwhile.</p>
             </div>
 
             <div className="bg-amber-50 border-l-4 border-[#c9a84c] p-5 rounded-r-lg mb-8">

@@ -58,7 +58,7 @@ export default function HotelRoomPage() {
 
             <div className="not-prose bg-[#0f2035] border-l-4 border-[#c9a84c] p-5 rounded-r-lg mb-6">
               <p className="text-xs font-semibold text-[#c9a84c] uppercase tracking-wide mb-2">Quick Answer</p>
-              <p className="text-white text-sm leading-relaxed">If your SIPP held hotel rooms or serviced accommodation, you may have a claim against the adviser and/or the SIPP operator. Whether or not the hotel is still operating does not affect this. Contact us for a free assessment — FSCS claims may be available.</p>
+              <p data-answer-block className="text-white text-sm leading-relaxed">If your SIPP held hotel rooms or serviced accommodation, you may have a claim against the adviser and/or the SIPP operator. Whether or not the hotel is still operating does not affect this. Contact us for a free assessment — FSCS claims may be available.</p>
             </div>
 
             <h2>How Hotel Room SIPP Schemes Worked</h2>

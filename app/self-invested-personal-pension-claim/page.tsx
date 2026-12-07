@@ -70,7 +70,7 @@ export default function SIPPClaimPage() {
 
             <div className="not-prose bg-[#0f2035] border-l-4 border-[#c9a84c] p-5 rounded-r-lg mb-6">
               <p className="text-xs font-semibold text-[#c9a84c] uppercase tracking-wide mb-2">Quick Answer</p>
-              <p className="text-white text-sm leading-relaxed">If you were advised to invest your pension in a SIPP holding high-risk or illiquid investments — and you were not properly warned about those risks — you may have a <strong className="text-white">SIPP mis-selling claim</strong> against your adviser, the SIPP operator, or both. The FCA and Financial Ombudsman have ruled in favour of claimants in many similar cases.</p>
+              <p data-answer-block className="text-white text-sm leading-relaxed">If you were advised to invest your pension in a SIPP holding high-risk or illiquid investments — and you were not properly warned about those risks — you may have a <strong className="text-white">SIPP mis-selling claim</strong> against your adviser, the SIPP operator, or both. The FCA and Financial Ombudsman have ruled in favour of claimants in many similar cases.</p>
             </div>
 
             <h2>What Is SIPP Mis-Selling?</h2>

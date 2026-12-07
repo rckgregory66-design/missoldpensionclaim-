@@ -52,7 +52,7 @@ export default function FSCSPage() {
 
             <div className="not-prose bg-[#0f2035] border-l-4 border-[#c9a84c] p-5 rounded-r-lg mb-6">
               <p className="text-xs font-semibold text-[#c9a84c] uppercase tracking-wide mb-2">Quick Answer</p>
-              <p className="text-white text-sm leading-relaxed">The FSCS compensates people who received bad pension advice from a firm that has since failed and can no longer pay. If your adviser firm is still trading, you should use the Financial Ombudsman Service instead. Both routes are free and do not require a solicitor, though professional help can be useful for complex or high-value cases.</p>
+              <p data-answer-block className="text-white text-sm leading-relaxed">The FSCS compensates people who received bad pension advice from a firm that has since failed and can no longer pay. If your adviser firm is still trading, you should use the Financial Ombudsman Service instead. Both routes are free and do not require a solicitor, though professional help can be useful for complex or high-value cases.</p>
             </div>
 
             <div className="bg-blue-50 border-l-4 border-blue-400 p-5 rounded-r-lg mb-8">

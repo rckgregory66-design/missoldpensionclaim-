@@ -71,7 +71,7 @@ export default function FSCSCompensationLimitPage() {
 
             <div className="not-prose bg-[#0f2035] border-l-4 border-[#c9a84c] p-5 rounded-r-lg mb-6">
               <p className="text-xs font-semibold text-[#c9a84c] uppercase tracking-wide mb-2">Quick Answer</p>
-              <p className="text-white text-sm leading-relaxed">The current FSCS limit for pension mis-selling claims is <strong className="text-white">£85,000 per person per failed firm</strong>. If your loss is higher, or if multiple firms were involved, there may be other routes to pursue the full amount. A solicitor can advise on your specific situation.</p>
+              <p data-answer-block className="text-white text-sm leading-relaxed">The current FSCS limit for pension mis-selling claims is <strong className="text-white">£85,000 per person per failed firm</strong>. If your loss is higher, or if multiple firms were involved, there may be other routes to pursue the full amount. A solicitor can advise on your specific situation.</p>
             </div>
 
             <h2>What Is the FSCS Compensation Limit for Pension Claims?</h2>

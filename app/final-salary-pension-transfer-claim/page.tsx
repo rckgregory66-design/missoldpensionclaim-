@@ -70,7 +70,7 @@ export default function FinalSalaryTransferClaimPage() {
 
             <div className="not-prose bg-[#0f2035] border-l-4 border-[#c9a84c] p-5 rounded-r-lg mb-6">
               <p className="text-xs font-semibold text-[#c9a84c] uppercase tracking-wide mb-2">Quick Answer</p>
-              <p className="text-white text-sm leading-relaxed">If you were advised to transfer out of a final salary or defined benefit pension by a financial adviser and you now have less pension income than you expected, you may have a <strong className="text-white">mis-selling claim</strong>. The FCA has identified widespread failings in this area. Compensation can be very significant.</p>
+              <p data-answer-block className="text-white text-sm leading-relaxed">If you were advised to transfer out of a final salary or defined benefit pension by a financial adviser and you now have less pension income than you expected, you may have a <strong className="text-white">mis-selling claim</strong>. The FCA has identified widespread failings in this area. Compensation can be very significant.</p>
             </div>
 
             <h2>What Makes a Final Salary Pension So Valuable?</h2>

@@ -64,7 +64,7 @@ export default function LGPSPage() {
 
             <div className="not-prose bg-[#0f2035] border-l-4 border-[#c9a84c] p-5 rounded-r-lg mb-6">
               <p className="text-xs font-semibold text-[#c9a84c] uppercase tracking-wide mb-2">Quick Answer</p>
-              <p className="text-white text-sm leading-relaxed">The FCA's position is that transferring out of a defined benefit scheme such as the Local Government Pension Scheme (LGPS) is not in most people's best interests. If you were advised to transfer and suffered a loss, you may have a compensation claim. Time limits apply, so contact us for a free review promptly.</p>
+              <p data-answer-block className="text-white text-sm leading-relaxed">The FCA's position is that transferring out of a defined benefit scheme such as the Local Government Pension Scheme (LGPS) is not in most people's best interests. If you were advised to transfer and suffered a loss, you may have a compensation claim. Time limits apply, so contact us for a free review promptly.</p>
             </div>
 
             <div className="not-prose bg-red-50 border-l-4 border-red-400 p-5 rounded-r-lg mb-8 flex gap-3">

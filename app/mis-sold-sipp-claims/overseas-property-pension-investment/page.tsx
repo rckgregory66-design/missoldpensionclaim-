@@ -12,7 +12,7 @@ import AuthorBox from '@/components/AuthorBox'
 import TLDRBox from '@/components/TLDRBox'
 
 export const metadata: Metadata = {
-  title: 'Overseas Property SIPP Investment Claims | Pension Mis-Selling',
+  title: 'Overseas Property SIPP Investment Claims',
   description: 'Was your SIPP invested in overseas property? Off-plan or foreign property in a pension was high-risk and often mis-sold. Free solicitor review — claim today.',
   alternates: { canonical: '/mis-sold-sipp-claims/overseas-property-pension-investment/' },
   openGraph: pageOpenGraph('/mis-sold-sipp-claims/overseas-property-pension-investment/'),
@@ -58,7 +58,7 @@ export default function OverseasPropertyPage() {
 
             <div className="not-prose bg-[#0f2035] border-l-4 border-[#c9a84c] p-5 rounded-r-lg mb-6">
               <p className="text-xs font-semibold text-[#c9a84c] uppercase tracking-wide mb-2">Quick Answer</p>
-              <p className="text-white text-sm leading-relaxed">If your SIPP held overseas property investments — whether or not the development completed — you may have a claim against the financial adviser and/or SIPP operator. FSCS claims may be available if those firms have failed. Contact us for a free, no-obligation assessment.</p>
+              <p data-answer-block className="text-white text-sm leading-relaxed">If your SIPP held overseas property investments — whether or not the development completed — you may have a claim against the financial adviser and/or SIPP operator. FSCS claims may be available if those firms have failed. Contact us for a free, no-obligation assessment.</p>
             </div>
 
             <h2>Why Overseas Property Was Unsuitable as a SIPP Investment</h2>

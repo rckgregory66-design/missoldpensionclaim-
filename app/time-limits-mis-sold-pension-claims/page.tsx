@@ -51,7 +51,7 @@ export default function TimeLimitsPage() {
 
             <div className="not-prose bg-[#0f2035] border-l-4 border-[#c9a84c] p-5 rounded-r-lg mb-6">
               <p className="text-xs font-semibold text-[#c9a84c] uppercase tracking-wide mb-2">Quick Answer</p>
-              <p className="text-white text-sm leading-relaxed"><a href="/financial-ombudsman-pension-complaints/" className="text-[#c9a84c] underline">FOS complaints</a> generally must be referred within six months of the firm's final response. Legal claims usually have a six-year limit from the loss, or three years from when you knew about it. FSCS has its own rules. The clock on older cases can start later than expected, so seek advice before assuming you are out of time.</p>
+              <p data-answer-block className="text-white text-sm leading-relaxed"><a href="/financial-ombudsman-pension-complaints/" className="text-[#c9a84c] underline">FOS complaints</a> generally must be referred within six months of the firm's final response. Legal claims usually have a six-year limit from the loss, or three years from when you knew about it. FSCS has its own rules. The clock on older cases can start later than expected, so seek advice before assuming you are out of time.</p>
             </div>
 
             <div className="bg-blue-50 border-l-4 border-blue-400 p-5 rounded-r-lg mb-6">

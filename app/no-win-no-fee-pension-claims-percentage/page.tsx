@@ -55,7 +55,7 @@ export default function NoWinNoFeePercentagePage() {
 
             <div className="not-prose bg-[#0f2035] border-l-4 border-[#c9a84c] p-5 rounded-r-lg mb-6">
               <p className="text-xs font-semibold text-[#c9a84c] uppercase tracking-wide mb-2">Quick Answer</p>
-              <p className="text-white text-sm leading-relaxed">No win no fee solicitors for pension mis-selling claims typically charge 15–35% of the compensation recovered. Complex DB transfer claims tend to sit towards the upper end. If the claim fails, you pay nothing. Confirm the exact terms before signing any agreement.</p>
+              <p data-answer-block className="text-white text-sm leading-relaxed">No win no fee solicitors for pension mis-selling claims typically charge 15–35% of the compensation recovered. Complex DB transfer claims tend to sit towards the upper end. If the claim fails, you pay nothing. Confirm the exact terms before signing any agreement.</p>
             </div>
 
             <h2>What Is a Conditional Fee Agreement (CFA)?</h2>

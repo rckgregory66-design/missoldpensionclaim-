@@ -70,7 +70,7 @@ export default function PensionTransferClaimPage() {
 
             <div className="not-prose bg-[#0f2035] border-l-4 border-[#c9a84c] p-5 rounded-r-lg mb-6">
               <p className="text-xs font-semibold text-[#c9a84c] uppercase tracking-wide mb-2">Quick Answer</p>
-              <p className="text-white text-sm leading-relaxed">If a financial adviser told you to transfer out of a defined benefit or final salary pension — including the British Steel Pension Scheme — and you now believe that advice was wrong, you may have a <strong className="text-white">pension transfer mis-selling claim</strong>. Compensation can be significant, particularly where substantial guaranteed income was lost.</p>
+              <p data-answer-block className="text-white text-sm leading-relaxed">If a financial adviser told you to transfer out of a defined benefit or final salary pension — including the British Steel Pension Scheme — and you now believe that advice was wrong, you may have a <strong className="text-white">pension transfer mis-selling claim</strong>. Compensation can be significant, particularly where substantial guaranteed income was lost.</p>
             </div>
 
             <h2>What Is a Defined Benefit Pension Transfer?</h2>

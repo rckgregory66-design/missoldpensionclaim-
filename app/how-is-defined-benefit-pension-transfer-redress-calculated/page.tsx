@@ -55,7 +55,7 @@ export default function DBRedressPage() {
 
             <div className="not-prose bg-[#0f2035] border-l-4 border-[#c9a84c] p-5 rounded-r-lg mb-6">
               <p className="text-xs font-semibold text-[#c9a84c] uppercase tracking-wide mb-2">Quick Answer</p>
-              <p className="text-white text-sm leading-relaxed">DB transfer redress = the cost of replacing the guaranteed benefits you gave up (the comparator value) minus the current value of your actual pension fund. The difference is what the firm must pay. Interest is added for the period of loss. Because guaranteed income is expensive to replicate, this gap is often very large.</p>
+              <p data-answer-block className="text-white text-sm leading-relaxed">DB transfer redress = the cost of replacing the guaranteed benefits you gave up (the comparator value) minus the current value of your actual pension fund. The difference is what the firm must pay. Interest is added for the period of loss. Because guaranteed income is expensive to replicate, this gap is often very large.</p>
             </div>
 
             <h2>The Core Principle: Restoration</h2>

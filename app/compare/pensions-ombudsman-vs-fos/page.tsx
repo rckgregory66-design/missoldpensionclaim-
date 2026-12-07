@@ -69,7 +69,7 @@ export default function PensionsOmbudsmansVsFOSPage() {
 
             <div className="not-prose bg-[#0f2035] border-l-4 border-[#c9a84c] p-5 rounded-r-lg mb-8">
               <p className="text-xs font-semibold text-[#c9a84c] uppercase tracking-wide mb-2">Quick Answer</p>
-              <p className="text-white text-sm leading-relaxed">If you were given unsuitable advice to transfer your pension — by a financial adviser — go to the FOS. If your pension scheme made errors in calculating or paying your benefits, go to the Pensions Ombudsman. For mis-selling, the FOS is the right body.</p>
+              <p data-answer-block className="text-white text-sm leading-relaxed">If you were given unsuitable advice to transfer your pension — by a financial adviser — go to the FOS. If your pension scheme made errors in calculating or paying your benefits, go to the Pensions Ombudsman. For mis-selling, the FOS is the right body.</p>
             </div>
 
             <h2>Head-to-Head Comparison</h2>

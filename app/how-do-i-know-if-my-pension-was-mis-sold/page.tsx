@@ -12,7 +12,7 @@ import AuthorBox from '@/components/AuthorBox'
 import TLDRBox from '@/components/TLDRBox'
 
 export const metadata: Metadata = {
-  title: 'How Do I Know If My Pension Was Mis-Sold? | Eligibility Checklist',
+  title: 'How Do I Know If My Pension Was Mis-Sold? Checklist',
   description: 'Use our practical checklist to identify the signs that your pension may have been mis-sold. Find out whether you may have grounds for a compensation claim.',
   alternates: { canonical: '/how-do-i-know-if-my-pension-was-mis-sold/' },
   openGraph: pageOpenGraph('/how-do-i-know-if-my-pension-was-mis-sold/'),
@@ -66,7 +66,7 @@ export default function EligibilityPage() {
 
             <div className="not-prose bg-[#0f2035] border-l-4 border-[#c9a84c] p-5 rounded-r-lg mb-6">
               <p className="text-xs font-semibold text-[#c9a84c] uppercase tracking-wide mb-2">Quick Answer</p>
-              <p className="text-white text-sm leading-relaxed">The most common signs of pension mis-selling are: being advised to transfer out of a <a href="/defined-benefit-pension-transfer-claims/" className="text-[#c9a84c] underline">final salary or defined benefit scheme</a>; being moved into a <a href="/mis-sold-sipp-claims/" className="text-[#c9a84c] underline">SIPP</a> without proper explanation; having pension funds invested in <a href="/high-risk-pension-investment-claims/" className="text-[#c9a84c] underline">high-risk products</a>; or receiving advice that was not based on your personal circumstances. If any of these apply, it is worth a free review.</p>
+              <p data-answer-block className="text-white text-sm leading-relaxed">The most common signs of pension mis-selling are: being advised to transfer out of a <a href="/defined-benefit-pension-transfer-claims/" className="text-[#c9a84c] underline">final salary or defined benefit scheme</a>; being moved into a <a href="/mis-sold-sipp-claims/" className="text-[#c9a84c] underline">SIPP</a> without proper explanation; having pension funds invested in <a href="/high-risk-pension-investment-claims/" className="text-[#c9a84c] underline">high-risk products</a>; or receiving advice that was not based on your personal circumstances. If any of these apply, it is worth a free review.</p>
             </div>
 
             <div className="bg-blue-50 border-l-4 border-blue-400 p-5 rounded-r-lg mb-4">

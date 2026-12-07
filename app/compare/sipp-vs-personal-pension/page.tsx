@@ -12,7 +12,7 @@ import AuthorBox from '@/components/AuthorBox'
 import TLDRBox from '@/components/TLDRBox'
 
 export const metadata: Metadata = {
-  title: 'SIPP vs Personal Pension: Key Differences | Mis-Selling Guide',
+  title: 'SIPP vs Personal Pension: Key Differences Explained',
   description: 'What is the difference between a SIPP and a personal pension, and was a SIPP the right product for you? Key to assessing mis-selling.',
   alternates: { canonical: '/compare/sipp-vs-personal-pension/' },
   openGraph: pageOpenGraph('/compare/sipp-vs-personal-pension/'),
@@ -60,7 +60,7 @@ export default function SIPPvsPersonalPensionPage() {
             <p className="text-lg text-gray-600 mb-6 leading-relaxed speakable"><Link href="/mis-sold-sipp-claims/" className="text-[#1e3a5f] underline">SIPPs</Link> are legitimate pension products — but they are suitable for a relatively narrow audience. The widespread mis-selling of SIPPs occurred because advisers recommended them to mainstream pension savers as vehicles for high-risk investments that would never have been available in a standard pension. Understanding the difference between the two products is key to identifying whether you were mis-sold.</p>
             <div className="not-prose bg-[#0f2035] border-l-4 border-[#c9a84c] p-5 rounded-r-lg mb-8">
               <p className="text-xs font-semibold text-[#c9a84c] uppercase tracking-wide mb-2">Quick Answer</p>
-              <p className="text-white text-sm leading-relaxed">If you were moved from a standard pension or workplace scheme into a SIPP, particularly to invest in high-risk alternatives — and you were a mainstream pension saver without sophisticated investment experience — that advice was likely unsuitable. Contact us for a free review.</p>
+              <p data-answer-block className="text-white text-sm leading-relaxed">If you were moved from a standard pension or workplace scheme into a SIPP, particularly to invest in high-risk alternatives — and you were a mainstream pension saver without sophisticated investment experience — that advice was likely unsuitable. Contact us for a free review.</p>
             </div>
             <h2>SIPP vs Personal Pension — Side by Side</h2>
             <div className="not-prose overflow-x-auto mb-8">

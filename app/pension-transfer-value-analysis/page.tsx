@@ -55,7 +55,7 @@ export default function TVASPage() {
 
             <div className="not-prose bg-[#0f2035] border-l-4 border-[#c9a84c] p-5 rounded-r-lg mb-6">
               <p className="text-xs font-semibold text-[#c9a84c] uppercase tracking-wide mb-2">Quick Answer</p>
-              <p className="text-white text-sm leading-relaxed">A TVAS compared your DB scheme's guaranteed benefits against what your transfer value could realistically achieve once invested. A high critical yield almost always showed a transfer was unsuitable. If your adviser recommended the transfer regardless, that may be evidence of mis-selling.</p>
+              <p data-answer-block className="text-white text-sm leading-relaxed">A TVAS compared your DB scheme's guaranteed benefits against what your transfer value could realistically achieve once invested. A high critical yield almost always showed a transfer was unsuitable. If your adviser recommended the transfer regardless, that may be evidence of mis-selling.</p>
             </div>
 
             <h2>How a TVAS Worked</h2>

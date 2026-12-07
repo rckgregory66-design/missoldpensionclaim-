@@ -12,7 +12,7 @@ import AuthorBox from '@/components/AuthorBox'
 import TLDRBox from '@/components/TLDRBox'
 
 export const metadata: Metadata = {
-  title: 'Financial Adviser Duty of Care | What Advisers Owe You by Law',
+  title: 'Financial Adviser Duty of Care: What Advisers Owe You',
   description: 'UK financial advisers owe clients a strict duty of care under FCA rules. Understand what standards apply, what a breach looks like, and how to claim.',
   alternates: { canonical: '/financial-adviser-duty-of-care/' },
   openGraph: pageOpenGraph('/financial-adviser-duty-of-care/'),
@@ -61,7 +61,7 @@ export default function FinancialAdviserDutyPage() {
             <p className="text-lg text-gray-600 mb-6 leading-relaxed speakable">Financial advisers in the UK are subject to some of the most demanding conduct standards in any regulated sector. These are not guidelines — they are legal and regulatory requirements, backed by enforcement powers and compensation schemes. Understanding what your adviser owed you is the starting point for understanding whether you have a claim.</p>
             <div className="not-prose bg-[#0f2035] border-l-4 border-[#c9a84c] p-5 rounded-r-lg mb-6">
               <p className="text-xs font-semibold text-[#c9a84c] uppercase tracking-wide mb-2">Quick Answer</p>
-              <p className="text-white text-sm leading-relaxed">FCA-regulated advisers owe you duties of suitability, best interests, and transparent charging. Breach of those duties — causing you a financial loss — can give rise to a claim for compensation. Contact us for a free assessment of your case.</p>
+              <p data-answer-block className="text-white text-sm leading-relaxed">FCA-regulated advisers owe you duties of suitability, best interests, and transparent charging. Breach of those duties — causing you a financial loss — can give rise to a claim for compensation. Contact us for a free assessment of your case.</p>
             </div>
             <h2>Your Adviser's Key Duties Under FCA Rules</h2>
             <div className="not-prose space-y-3 mb-8">

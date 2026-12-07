@@ -58,7 +58,7 @@ export default function GreenEnergyPage() {
 
             <div className="not-prose bg-[#0f2035] border-l-4 border-[#c9a84c] p-5 rounded-r-lg mb-6">
               <p className="text-xs font-semibold text-[#c9a84c] uppercase tracking-wide mb-2">Quick Answer</p>
-              <p className="text-white text-sm leading-relaxed">If your pension was moved into a SIPP and invested in solar panels, carbon credits, biofuel or other green energy assets, you may have a substantial claim. Many of the firms involved have since failed. Contact us for a free initial review — the FSCS may be able to compensate eligible claimants.</p>
+              <p data-answer-block className="text-white text-sm leading-relaxed">If your pension was moved into a SIPP and invested in solar panels, carbon credits, biofuel or other green energy assets, you may have a substantial claim. Many of the firms involved have since failed. Contact us for a free initial review — the FSCS may be able to compensate eligible claimants.</p>
             </div>
 
             <div className="not-prose bg-amber-50 border-l-4 border-[#c9a84c] p-5 rounded-r-lg mb-8 flex gap-3">

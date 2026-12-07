@@ -11,7 +11,7 @@ import TLDRBox from '@/components/TLDRBox'
 import { BreadcrumbSchema, WebPageSchema, ArticleSchema, FAQSchema } from '@/components/Schema'
 
 export const metadata: Metadata = {
-  title: 'Can I Claim If My Pension Adviser Has Gone Bust? | FSCS Guide',
+  title: 'Can I Claim If My Pension Adviser Has Gone Bust? FSCS Guide',
   description: 'If your financial adviser has gone out of business, you may still be able to claim compensation through the FSCS. Solicitor-led guide to your options.',
   alternates: { canonical: '/can-i-claim-if-adviser-has-gone-bust/' },
   openGraph: pageOpenGraph('/can-i-claim-if-adviser-has-gone-bust/'),
@@ -54,7 +54,7 @@ export default function AdviserGoneBustPage() {
             </p>
             <div className="not-prose bg-[#0f2035] border-l-4 border-[#c9a84c] p-5 rounded-r-lg mb-6">
               <p className="text-xs font-semibold text-[#c9a84c] uppercase tracking-wide mb-2">Quick Answer</p>
-              <p className="text-white text-sm leading-relaxed">Yes. If your adviser's firm was FCA-authorised and has since failed, the FSCS may compensate you up to the current FSCS limit. The firm closing does not end your right to claim — the FSCS is designed exactly for this situation. Contact us for a free assessment.</p>
+              <p data-answer-block className="text-white text-sm leading-relaxed">Yes. If your adviser's firm was FCA-authorised and has since failed, the FSCS may compensate you up to the current FSCS limit. The firm closing does not end your right to claim — the FSCS is designed exactly for this situation. Contact us for a free assessment.</p>
             </div>
 
             <h2>What Happens When a Financial Adviser Goes Out of Business?</h2>
