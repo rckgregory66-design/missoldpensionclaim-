@@ -12,7 +12,7 @@ import AuthorBox from '@/components/AuthorBox'
 import TLDRBox from '@/components/TLDRBox'
 
 export const metadata: Metadata = {
-  title: 'Defined Benefit Pension Transfer Claims | Final Salary',
+  title: 'DB Pension Transfer Claims | Defined Benefit Transfers',
   description: 'Were you advised to transfer out of a final salary or defined benefit pension? Find out whether the advice may have been unsuitable and what your options are.',
   alternates: { canonical: '/defined-benefit-pension-transfer-claims/' },
   openGraph: pageOpenGraph('/defined-benefit-pension-transfer-claims/'),
