@@ -54,6 +54,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <Footer />
         <CookieBanner />
         <MobileCTA />
+        <script defer src="/consent.js" data-token="65cac1bfacbf4900b9ff8846ab089dfa" data-key="cookie-consent" data-value="accepted" />
       </body>
     </html>
   )

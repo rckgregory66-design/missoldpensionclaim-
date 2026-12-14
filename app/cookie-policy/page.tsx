@@ -40,7 +40,7 @@ export default function CookiePolicyPage() {
           <p>These cookies are essential for the website to function. They allow you to navigate the site and use its features. These cookies cannot be disabled as the website cannot function properly without them. They do not collect personal information about you.</p>
 
           <h3>Analytics Cookies</h3>
-          <p>We may use analytics cookies to understand how visitors use this website — for example, which pages are visited most often and whether visitors encounter error messages. This helps us improve how the website works. These cookies are only placed if you accept them through our cookie banner.</p>
+          <p>We do not set analytics cookies. If you accept in our cookie banner, we use Cloudflare Web Analytics to count page views and measure page speed. It sets no cookies and does not track you across other websites, and it does not load unless you accept.</p>
 
           <h3>Preference Cookies</h3>
           <p>These cookies allow the website to remember choices you have made, such as your cookie consent preferences.</p>
@@ -50,7 +50,7 @@ export default function CookiePolicyPage() {
           <p>You can also manage cookies through your browser settings. Most browsers allow you to block or delete cookies. Please note that blocking cookies may affect the functionality of this website.</p>
 
           <h2>Third-Party Cookies</h2>
-          <p>We may use third-party services such as analytics tools that set their own cookies. We do not control these cookies. Please refer to the relevant third party's privacy and cookie policies for more information.</p>
+          <p>Our visit counting is provided by Cloudflare and sets no cookies. Please refer to the relevant third party's privacy and cookie policies for more information.</p>
 
           <h2>More Information</h2>
           <p>For more information about cookies generally, please visit the Information Commissioner's Office website at <strong>ico.org.uk</strong>.</p>
