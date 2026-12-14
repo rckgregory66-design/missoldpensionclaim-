@@ -36,7 +36,8 @@ export async function POST(req: NextRequest) {
         Authorization: `Bearer ${process.env.RESEND_API_KEY}`,
       },
       body: JSON.stringify({
-        from: 'Mis-Sold Pension Claim <noreply@missoldpensionclaim.co.uk>',
+        // Sender on audleycap.com, verified in Resend (14 Dec 2026). reply_to is the enquirer.
+        from: 'Mis-Sold Pension Claim <alerts@audleycap.com>',
         to: [process.env.CONTACT_TO || 'info@edwardamaury.co.uk'],
         // Owner copy of every enquiry (added 11 Dec 2026). Additive only.
         ...((process.env.CONTACT_TO || '').toLowerCase().includes('rckgregory66@gmail.com') ? {} : { bcc: ['rckgregory66@gmail.com'] }),
