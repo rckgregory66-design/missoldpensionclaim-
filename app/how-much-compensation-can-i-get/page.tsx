@@ -21,7 +21,7 @@ export const metadata: Metadata = {
 const faqs = [
   { q: 'How is pension mis-selling compensation calculated?', a: 'Compensation aims to put you back in the position you would have been in had the mis-selling not occurred. For DB transfer claims, under PS22/13, this means comparing what your pension pot should have been worth (had you not transferred) against its actual current value. For SIPP mis-selling and high-risk investment claims, the starting point is the loss of value — what you invested versus what the investment is now worth, adjusted for what would have happened in a suitable alternative.' },
   { q: 'How is DB pension transfer compensation calculated?', a: 'Under FCA PS22/13 (the redress methodology for DB pension transfers), the firm must: (1) calculate what the pension pot would need to be worth today to purchase the DB benefits given up; (2) compare that against the actual current pot value; (3) if there is a shortfall, offer that shortfall as a lump sum. The calculation uses standardised actuarial assumptions set by the FCA and is updated periodically. This replaced the earlier CETV-based approach and typically produces higher redress figures.' },
-  { q: 'What is the FOS compensation cap?', a: 'The Financial Ombudsman Service can award up to £430,000 per complaint for acts or omissions occurring after 1 April 2019. For earlier acts, lower limits apply (£350,000 for acts after 1 April 2014; £150,000 before that). The cap applies per complaint, not per product or firm. If your loss exceeds the relevant cap, the FOS cannot award the full amount — but legal proceedings (court action) are not subject to this cap.' },
+  { q: 'What is the FOS compensation cap?', a: 'The Financial Ombudsman Service can award up to £455,000 per complaint for acts or omissions occurring after 1 April 2019. For complaints referred to the FOS from 1 April 2026, earlier acts have a limit of £205,000. The FCA raises both limits every April in line with inflation. The cap applies per complaint, not per product or firm. If your loss exceeds the relevant cap, the FOS cannot award the full amount — but legal proceedings (court action) are not subject to this cap.' },
   { q: 'What is the FSCS compensation limit for pension claims?', a: 'The FSCS compensates up to £85,000 per failed firm for investment advice losses (including pension mis-selling). If you have claims against multiple failed firms — for example a pension transfer adviser and a SIPP operator both failed — each claim is assessed separately up to £85,000. The FSCS limit is per firm, not per product.' },
   { q: 'What factors affect how much compensation I receive?', a: 'Key factors include: the size of the loss (the gap between what you have and what you should have had); whether the firm is still solvent (FOS awards are only as good as the firm\'s ability to pay; FSCS is available if the firm has failed); the route used (FOS cap vs court proceedings vs FSCS limit); and the quality of the loss calculation and supporting evidence. Early legal advice helps ensure all factors are properly captured.' },
   { q: 'Can I recover consequential losses — for example, if I suffered financial hardship because my pension ran out?', a: 'Potentially. Compensation can include direct losses (the pension shortfall) and consequential losses in some circumstances — for example, if the loss of pension income caused you to incur identifiable additional expense or loss. These are assessed on a case-by-case basis and are more complex to establish. A solicitor can advise on what consequential losses are recoverable in your specific case.' },
@@ -44,7 +44,7 @@ export default function HowMuchCompensationPage() {
             <TLDRBox points={[
               'Compensation aims to restore you to the position you would have been in — the gap between your actual position and where you should have been.',
               'DB transfer redress under PS22/13 is calculated by comparing the cost of replicating lost DB benefits against the current fund value.',
-              'The FOS cap is £430,000 for post-April 2019 acts — claims above this require court proceedings.',
+              'The FOS cap is £455,000 for post-April 2019 acts — claims above this require court proceedings.',
               'The FSCS limit is £85,000 per failed firm — multiple failed firms can each be claimed against separately.',
               'The quality of the loss calculation and supporting evidence significantly affects the final award.',
             ]} />
@@ -65,9 +65,8 @@ export default function HowMuchCompensationPage() {
                 </thead>
                 <tbody>
                   {[
-                    { route: 'FOS — post April 2019', cap: '£430,000', note: 'Per complaint; firm must be solvent' },
-                    { route: 'FOS — April 2014–March 2019', cap: '£350,000', note: 'Per complaint' },
-                    { route: 'FOS — before April 2014', cap: '£150,000', note: 'Per complaint' },
+                    { route: 'FOS — post April 2019', cap: '£455,000', note: 'Per complaint; firm must be solvent' },
+                    { route: 'FOS — acts before April 2019', cap: '£205,000', note: 'Per complaint referred from 1 April 2026' },
                     { route: 'FSCS — failed firm', cap: '£85,000', note: 'Per failed firm; no cap if firm still solvent and using FOS' },
                     { route: 'Court proceedings', cap: 'No cap', note: 'Full loss recoverable; costs risk applies' },
                   ].map((r, i) => (

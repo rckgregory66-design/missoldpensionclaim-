@@ -117,7 +117,7 @@ export default function CarlislePensionClaimsPage() {
             <h2>How Pension Mis-Selling Claims Work</h2>
             <p>Most pension mis-selling claims follow one of two routes:</p>
             <ul>
-              <li><strong>Financial Ombudsman Service (FOS)</strong> — where the adviser firm is still solvent. The FOS can award up to £430,000 per complaint (for acts after April 2019). See our <Link href="/financial-ombudsman-pension-complaints/" className="text-[#1e3a5f] underline">FOS pension complaints guide</Link>.</li>
+              <li><strong>Financial Ombudsman Service (FOS)</strong> — where the adviser firm is still solvent. The FOS can award up to £455,000 per complaint (for acts after April 2019). See our <Link href="/financial-ombudsman-pension-complaints/" className="text-[#1e3a5f] underline">FOS pension complaints guide</Link>.</li>
               <li><strong>Financial Services Compensation Scheme (FSCS)</strong> — where the adviser firm has failed and been declared in default by the FSCS. The FSCS applies a compensation limit per firm. See our <Link href="/fscs-pension-claims/" className="text-[#1e3a5f] underline">FSCS pension claims guide</Link>.</li>
             </ul>
             <p>Where losses exceed the FOS cap, or where there are multiple respondents, court proceedings may also be appropriate. We advise on the best route for your specific circumstances.</p>

@@ -31,7 +31,7 @@ const faqs = [
 const rows = [
   { factor: 'Type of complaint', tpo: 'Pension scheme maladministration', fos: 'Unsuitable financial advice; mis-sold products' },
   { factor: 'Who you complain about', tpo: 'Pension scheme trustees/administrators', fos: 'Financial advisers; SIPP operators' },
-  { factor: 'Compensation for mis-selling', tpo: 'No — not within TPO jurisdiction', fos: 'Yes — up to £430,000 cap (post-April 2019)' },
+  { factor: 'Compensation for mis-selling', tpo: 'No — not within TPO jurisdiction', fos: 'Yes — up to £455,000 cap (post-April 2019)' },
   { factor: 'Compensation for admin errors', tpo: 'Yes — for maladministration loss', fos: 'Limited — primarily covers advice failures' },
   { factor: 'Time limit', tpo: '3 years from act/omission or knowledge', fos: '6 months from firm\'s final response' },
   { factor: 'Pre-requisite', tpo: 'Must complain to scheme first', fos: 'Must complain to firm first (8 weeks)' },

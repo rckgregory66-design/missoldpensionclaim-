@@ -41,7 +41,7 @@ const faqs = [
   },
   {
     q: 'Is the FSCS limit the same as the Financial Ombudsman Service limit?',
-    a: 'No. The FSCS and FOS operate different compensation limits. The FOS limit for complaints about events on or after 1 April 2019 is £415,000, which is significantly higher than the FSCS limit. The FOS applies where the adviser firm is still trading; the FSCS applies where the firm has failed. The two schemes are independent of each other.',
+    a: 'No. The FSCS and FOS operate different compensation limits. The FOS limit for complaints about events on or after 1 April 2019 is £455,000, which is significantly higher than the FSCS limit. The FOS applies where the adviser firm is still trading; the FSCS applies where the firm has failed. The two schemes are independent of each other.',
   },
 ]
 
@@ -65,7 +65,7 @@ export default function FSCSCompensationLimitPage() {
               'The limit applies to claims for regulated investment advice — including pension transfer and SIPP advice.',
               'If two separate firms both failed and both gave you bad advice, you may be able to claim up to £85,000 from each.',
               'If your loss exceeds the limit, a solicitor can help you explore whether other parties in the advice chain are also liable.',
-              'The Financial Ombudsman Service has a higher limit (£415,000) but only applies where the adviser firm is still trading.',
+              'The Financial Ombudsman Service has a higher limit (£455,000) but only applies where the adviser firm is still trading.',
             ]} />
             <p className="text-lg text-gray-600 mb-6 leading-relaxed speakable">If your pension was mis-sold by a firm that has since failed, the Financial Services Compensation Scheme (<Link href="/fscs-pension-claims/" className="text-[#1e3a5f] underline">FSCS</Link>) may be able to compensate you. But the FSCS applies a cap on how much it will pay. This page explains the current FSCS pension compensation limit, how it works in practice, and what your options are if your loss exceeds it.</p>
 
@@ -90,7 +90,7 @@ export default function FSCSCompensationLimitPage() {
                 <tbody>
                   {[
                     ['FSCS', '£85,000 per person per firm', 'Adviser firm has failed / insolvent'],
-                    ['Financial Ombudsman (FOS)', '£415,000 (post-Apr 2019)', 'Adviser firm is still trading'],
+                    ['Financial Ombudsman (FOS)', '£455,000 (post-Apr 2019)', 'Adviser firm is still trading'],
                     ['Court / Legal action', 'No cap — full loss recoverable', 'Any situation — via litigation'],
                   ].map(([scheme, limit, when], i) => (
                     <tr key={i} className={i % 2 === 0 ? 'bg-white' : 'bg-[#f0f4f8]'}>
@@ -117,7 +117,7 @@ export default function FSCSCompensationLimitPage() {
             <p>If your loss is substantial, we recommend seeking advice on all available routes before accepting the FSCS payment as your only recourse. <Link href="/contact/" className="text-[#1e3a5f] underline">Contact us</Link> to discuss your situation.</p>
 
             <h2>FSCS vs Financial Ombudsman: Which Limit Is Higher?</h2>
-            <p>The <Link href="/compare/fos-vs-fscs/" className="text-[#1e3a5f] underline">Financial Ombudsman Service (FOS)</Link> has a significantly higher limit than the FSCS. For complaints about events on or after 1 April 2019, the FOS limit is £415,000. However, the FOS only applies where the adviser firm is still trading and able to pay. The two schemes are not alternatives you can choose between freely — the applicable scheme depends on whether the firm has failed.</p>
+            <p>The <Link href="/compare/fos-vs-fscs/" className="text-[#1e3a5f] underline">Financial Ombudsman Service (FOS)</Link> has a significantly higher limit than the FSCS. For complaints about events on or after 1 April 2019, the FOS limit is £455,000. However, the FOS only applies where the adviser firm is still trading and able to pay. The two schemes are not alternatives you can choose between freely — the applicable scheme depends on whether the firm has failed.</p>
 
             <h2>How to Make an FSCS Pension Claim</h2>
             <ol>

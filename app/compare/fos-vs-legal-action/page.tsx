@@ -20,7 +20,7 @@ export const metadata: Metadata = {
 
 const faqs = [
   { q: 'Should I use the FOS or take legal action for my pension mis-selling claim?', a: 'For most pension mis-selling claims, starting with the FOS complaint route is the right approach: it is free, relatively straightforward, and can result in binding compensation without any legal costs. Legal action tends to be appropriate where the FOS is not available, where the claim is very high value (above the FOS award limit), where the FOS has already rejected the complaint, or where speed and certainty of outcome are important and the case has strong prospects.' },
-  { q: 'What is the FOS compensation limit for pension claims?', a: 'The FOS can award up to £430,000 per complaint (for complaints referred from 1 April 2019 onwards). For very large pension claims — particularly defined benefit transfer cases — this limit can be reached, making legal action necessary to recover the full loss.' },
+  { q: 'What is the FOS compensation limit for pension claims?', a: 'The FOS can award up to £455,000 per complaint (for complaints referred from 1 April 2026 about acts on or after 1 April 2019). For very large pension claims — particularly defined benefit transfer cases — this limit can be reached, making legal action necessary to recover the full loss.' },
   { q: 'Is the FOS free to use?', a: 'Yes. The FOS service is free for consumers. You do not pay anything to bring a complaint, and firms — not consumers — pay the FOS\'s case fee. If you use a solicitor to help with the FOS process, you may incur legal fees — but many firms offer no win no fee arrangements for FOS-eligible claims.' },
   { q: 'How long does FOS vs court take?', a: 'FOS pension complaints typically take 6–18 months. Court proceedings, particularly if contested, can take 12 months to 3 years or more. However, many court cases settle before trial, and a well-prepared claim with strong prospects can sometimes settle quickly. The FOS route is generally faster for most cases.' },
   { q: 'Can I use both the FOS and legal action?', a: 'You can use the FOS first — and if the outcome is unsatisfactory, pursue legal action (subject to time limits). Once you accept a FOS final decision, you generally cannot then bring a court claim for the same loss. You should not run both routes simultaneously — resolve the FOS route first and then decide whether to litigate.' },
@@ -30,7 +30,7 @@ const faqs = [
 
 const comparison = [
   { feature: 'Cost to consumer', fos: 'Free', legal: 'Solicitor fees (no win no fee may apply)' },
-  { feature: 'Compensation cap', fos: '£430,000 per complaint', legal: 'No cap — full loss recoverable' },
+  { feature: 'Compensation cap', fos: '£455,000 per complaint', legal: 'No cap — full loss recoverable' },
   { feature: 'Typical timescale', fos: '6–18 months', legal: '12 months to 3+ years' },
   { feature: 'Binding on firm', fos: 'Yes (if you accept)', legal: 'Yes (court order or settlement)' },
   { feature: 'Evidence required', fos: 'Lower threshold — informal process', legal: 'Formal disclosure and witness statements' },
@@ -60,7 +60,7 @@ export default function FOSvsLegalPage() {
             <AuthorBox publishedDate="September 2026" />
             <TLDRBox points={[
               'The FOS is the right first step for most pension mis-selling claims — it is free, straightforward, and can produce binding compensation without legal costs.',
-              'Legal action has no compensation cap, making it essential for large-value DB transfer claims that exceed the £430,000 FOS limit.',
+              'Legal action has no compensation cap, making it essential for large-value DB transfer claims that exceed the £455,000 FOS limit.',
               'Legal proceedings are typically longer and more expensive than FOS, but may be appropriate after a FOS rejection or for complex/high-value cases.',
               'You can use FOS first and litigate afterwards if the outcome is unsatisfactory — but do not run both simultaneously.',
               'A solicitor can advise on the right route for your specific circumstances.',
@@ -70,7 +70,7 @@ export default function FOSvsLegalPage() {
 
             <div className="not-prose bg-[#0f2035] border-l-4 border-[#c9a84c] p-5 rounded-r-lg mb-6">
               <p className="text-xs font-semibold text-[#c9a84c] uppercase tracking-wide mb-2">Quick Answer</p>
-              <p data-answer-block className="text-white text-sm leading-relaxed">Use the FOS first in most cases — it is free and effective. Consider legal action if your claim exceeds the £430,000 FOS cap, if the FOS has rejected your complaint, or if speed and certainty justify litigation costs. A solicitor can advise which is right for you.</p>
+              <p data-answer-block className="text-white text-sm leading-relaxed">Use the FOS first in most cases — it is free and effective. Consider legal action if your claim exceeds the £455,000 FOS cap, if the FOS has rejected your complaint, or if speed and certainty justify litigation costs. A solicitor can advise which is right for you.</p>
             </div>
 
             <h2>Side-by-Side Comparison</h2>
@@ -99,7 +99,7 @@ export default function FOSvsLegalPage() {
             <div className="not-prose space-y-2 mb-6">
               {[
                 'The adviser firm is still FCA-authorised and trading',
-                'Your claim is within the £430,000 FOS award limit',
+                'Your claim is within the £455,000 FOS award limit',
                 'You want a free, accessible process without needing a solicitor',
                 'The claim is relatively straightforward and well-documented',
                 'You are prepared to wait 6–18 months for a resolution',
@@ -115,7 +115,7 @@ export default function FOSvsLegalPage() {
             <h2>When Legal Action May Be Better</h2>
             <div className="not-prose space-y-2 mb-6">
               {[
-                { text: 'Your claim exceeds £430,000 — the FOS cap means you cannot recover the full loss through FOS alone', warn: false },
+                { text: 'Your claim exceeds £455,000 — the FOS cap means you cannot recover the full loss through FOS alone', warn: false },
                 { text: 'The FOS has already rejected your complaint and you disagree with the outcome', warn: false },
                 { text: 'You need speed and certainty — a strong case may settle quickly once proceedings are issued', warn: false },
                 { text: 'The case involves complex legal points that courts are better placed to determine', warn: false },
@@ -129,7 +129,7 @@ export default function FOSvsLegalPage() {
             </div>
 
             <h2>The FOS Award Cap — Why It Matters for DB Transfer Claims</h2>
-            <p>The FOS can award up to £430,000 per complaint. For many standard pension mis-selling claims, this is more than sufficient. However, <Link href="/defined-benefit-pension-transfer-claims/" className="text-[#1e3a5f] underline">defined benefit</Link> pension transfer claims — particularly for claimants who transferred large funds or gave up very valuable scheme benefits — can involve losses that significantly exceed this limit.</p>
+            <p>The FOS can award up to £455,000 per complaint. For many standard pension mis-selling claims, this is more than sufficient. However, <Link href="/defined-benefit-pension-transfer-claims/" className="text-[#1e3a5f] underline">defined benefit</Link> pension transfer claims — particularly for claimants who transferred large funds or gave up very valuable scheme benefits — can involve losses that significantly exceed this limit.</p>
             <p>In these cases, a claimant who brings only an FOS complaint risks leaving significant money on the table. A solicitor can advise whether legal proceedings — in addition to or instead of the FOS route — are necessary to recover the full loss.</p>
             <Link href="/how-is-defined-benefit-pension-transfer-redress-calculated/" className="inline-flex items-center gap-1 text-[#1e3a5f] font-semibold underline text-sm">
               How DB transfer redress is calculated <ArrowRight size={12} />
